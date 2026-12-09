@@ -1,0 +1,148 @@
+/* ============================================================
+   GAME://TODO — 主题变量
+   每套主题只换变量，布局与组件样式共享
+   ============================================================ */
+
+html[data-theme='cyberpunk'] {
+  --bg: #06070b;
+  --bg-glow-1: rgba(0, 229, 255, 0.1);
+  --bg-glow-2: rgba(255, 42, 109, 0.09);
+  --panel: #0d0f15;
+  --panel-2: #141822;
+  --panel-3: #1b2230;
+  --line: rgba(0, 229, 255, 0.18);
+  --line-strong: rgba(252, 238, 10, 0.55);
+  --text: #e8f1f5;
+  --text-dim: #7c8b9b;
+  --accent: #fcee0a;
+  --accent-2: #00e5ff;
+  --accent-3: #ff2a6d;
+  --ok: #39ff88;
+  --danger: #ff2a4d;
+  --radius: 2px;
+  --clip-corner: polygon(
+    0 0,
+    calc(100% - 8px) 0,
+    100% 8px,
+    100% 100%,
+    8px 100%,
+    0 calc(100% - 8px)
+  );
+  --scan: 0.5;
+  --shadow: 0 0 18px rgba(0, 229, 255, 0.18);
+  --font-ui: 'Bahnschrift', 'Segoe UI', 'Microsoft YaHei UI', system-ui, sans-serif;
+  --font-mono: 'Consolas', 'Cascadia Mono', 'Microsoft YaHei UI', monospace;
+}
+
+html[data-theme='witcher'] {
+  --bg: #14100a;
+  --bg-glow-1: rgba(201, 162, 39, 0.12);
+  --bg-glow-2: rgba(139, 32, 32, 0.1);
+  --panel: #1d1710;
+  --panel-2: #241c13;
+  --panel-3: #2d2317;
+  --line: rgba(201, 162, 39, 0.28);
+  --line-strong: rgba(201, 162, 39, 0.7);
+  --text: #ece0c8;
+  --text-dim: #9c8f76;
+  --accent: #c9a227;
+  --accent-2: #b5762f;
+  --accent-3: #8b2020;
+  --ok: #7ea85c;
+  --danger: #a52626;
+  --radius: 3px;
+  --clip-corner: none;
+  --scan: 0;
+  --shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  --font-ui: 'Georgia', 'Cambria', 'Microsoft YaHei UI', serif;
+  --font-mono: 'Consolas', 'Microsoft YaHei UI', monospace;
+}
+
+html[data-theme='gow'] {
+  --bg: #0a0e13;
+  --bg-glow-1: rgba(160, 200, 230, 0.12);
+  --bg-glow-2: rgba(176, 58, 46, 0.12);
+  --panel: #111820;
+  --panel-2: #18222d;
+  --panel-3: #212d3a;
+  --line: rgba(190, 214, 232, 0.2);
+  --line-strong: rgba(207, 227, 240, 0.6);
+  --text: #e6eef5;
+  --text-dim: #8496a6;
+  --accent: #cfe3f0;
+  --accent-2: #7fa8c4;
+  --accent-3: #b03a2e;
+  --ok: #8fb98a;
+  --danger: #c0392b;
+  --radius: 1px;
+  --clip-corner: none;
+  --scan: 0;
+  --shadow: 0 8px 22px rgba(0, 0, 0, 0.55);
+  --font-ui: 'Segoe UI', 'Microsoft YaHei UI', system-ui, sans-serif;
+  --font-mono: 'Consolas', 'Microsoft YaHei UI', monospace;
+}
+
+html[data-theme='rdr2'] {
+  --bg: #17110a;
+  --bg-glow-1: rgba(208, 138, 78, 0.12);
+  --bg-glow-2: rgba(125, 90, 52, 0.14);
+  --panel: #241a10;
+  --panel-2: #2c2013;
+  --panel-3: #372818;
+  --line: rgba(208, 138, 78, 0.26);
+  --line-strong: rgba(208, 138, 78, 0.65);
+  --text: #f0e2c6;
+  --text-dim: #b0997a;
+  --accent: #d08a4e;
+  --accent-2: #a9713c;
+  --accent-3: #8c3b24;
+  --ok: #93a45c;
+  --danger: #b3422c;
+  --radius: 2px;
+  --clip-corner: none;
+  --scan: 0;
+  --shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+  --font-ui: 'Georgia', 'Cambria', 'Microsoft YaHei UI', serif;
+  --font-mono: 'Consolas', 'Microsoft YaHei UI', monospace;
+}
+
+html[data-theme='masseffect'] {
+  --bg: #04080f;
+  --bg-glow-1: rgba(53, 198, 255, 0.12);
+  --bg-glow-2: rgba(255, 122, 26, 0.1);
+  --panel: #08121c;
+  --panel-2: #0c1a28;
+  --panel-3: #122436;
+  --line: rgba(53, 198, 255, 0.22);
+  --line-strong: rgba(255, 122, 26, 0.65);
+  --text: #dfeaf5;
+  --text-dim: #7e95aa;
+  --accent: #ff7a1a;
+  --accent-2: #35c6ff;
+  --accent-3: #ff3d6e;
+  --ok: #3ddc97;
+  --danger: #ff3b52;
+  --radius: 2px;
+  --clip-corner: none;
+  --scan: 0;
+  --shadow: 0 0 20px rgba(53, 198, 255, 0.2);
+  --font-ui: 'Segoe UI', 'Microsoft YaHei UI', system-ui, sans-serif;
+  --font-mono: 'Consolas', 'Microsoft YaHei UI', monospace;
+}
+
+/* 主题色板（侧栏与设置里的圆点） */
+[data-theme-swatch='cyberpunk'] {
+  background: linear-gradient(135deg, #fcee0a 0%, #ff2a6d 100%);
+}
+[data-theme-swatch='witcher'] {
+  background: linear-gradient(135deg, #c9a227 0%, #8b2020 100%);
+}
+[data-theme-swatch='gow'] {
+  background: linear-gradient(135deg, #cfe3f0 0%, #b03a2e 100%);
+}
+[data-theme-swatch='rdr2'] {
+  background: linear-gradient(135deg, #d08a4e 0%, #7d5a34 100%);
+}
+[data-theme-swatch='masseffect'] {
+  background: linear-gradient(135deg, #35c6ff 0%, #ff7a1a 100%);
+}
